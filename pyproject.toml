@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hw09cio"
+version = "1.0.0"
+description = "Авторешатель задания 14 (ОГЭ Информатика, вариант ИН2290203) с поддержкой LibreOffice Calc (.ods) и Excel (.xlsx/.xls)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "openpyxl>=3.1.0",
+    "xlrd>=2.0.1",
+]
+
+[project.scripts]
+hw09cio = "hw09cio.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hw09cio*"]
